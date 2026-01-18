@@ -1,7 +1,7 @@
 class AuthController {
   registerUser = (req, res, next) => {
     res.json({
-      data: null,
+      data: req.body,
       message: "Register Data",
       status: "SUCCESS",
       options: null,
